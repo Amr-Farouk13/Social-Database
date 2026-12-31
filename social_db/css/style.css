@@ -1,0 +1,140 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #eeeaff, #f8f7ff);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-container {
+    width: 420px;
+    max-width: calc(100% - 30px);
+    background: white;
+    padding: 45px 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(70, 60, 120, 0.15);
+}
+
+.login-container::before {
+    content: "Socially";
+    display: block;
+    text-align: center;
+    font-size: 32px;
+    font-weight: bold;
+    color: #6c63ff;
+    margin-bottom: 25px;
+}
+
+.login-container h1 {
+    text-align: center;
+    margin: 0;
+    font-size: 28px;
+    color: #222;
+}
+
+.subtitle {
+    text-align: center;
+    color: #888;
+    margin: 10px 0 30px;
+}
+
+.login-container label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+}
+
+.login-container input,
+.login-container select {
+    width: 100%;
+    padding: 14px 15px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-size: 15px;
+    background-color: #fafafa;
+}
+
+.login-container input:focus,
+.login-container select:focus {
+    outline: none;
+    border-color: #6c63ff;
+    box-shadow: 0 0 0 3px rgba(108, 99, 255, 0.1);
+}
+
+.forgot-password {
+    display: block;
+    text-align: right;
+    margin-bottom: 22px;
+    color: #6c63ff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.login-container button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #6c63ff;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.login-container button:hover {
+    background: #574fd6;
+}
+
+.register-text {
+    text-align: center;
+    margin-top: 28px;
+    color: #888;
+    font-size: 14px;
+}
+
+.register-text a {
+    color: #6c63ff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.message,
+.error-message {
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    font-size: 14px;
+}
+
+.message {
+    background: #f0f0ff;
+    color: #574fd6;
+}
+
+.message.error,
+.error-message {
+    background: #fff0f0;
+    color: #a32929;
+}
+
+.message.success {
+    background: #edf9f1;
+    color: #22733d;
+}
+
+@media (max-width: 520px) {
+    .login-container {
+        padding: 32px 24px;
+    }
+}
